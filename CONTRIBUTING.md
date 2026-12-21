@@ -4,7 +4,7 @@ Thank you for your interest in contributing to OpenRiti. This guide applies to e
 
 The full guide is the [OpenRiti contributor guide](https://github.com/openriti-platform/openriti/blob/main/docs/contributors/README.md) in the core repository. These parts of it apply to every repository:
 
-- [GitHub workflow](https://github.com/openriti-platform/openriti/blob/main/docs/contributors/github_workflow.md): forking, branching, pull request titles, and the [DCO](https://developercertificate.org/) sign-off (`git commit -s`) that every commit needs.
+- [GitHub workflow](https://github.com/openriti-platform/openriti/blob/main/docs/contributors/github_workflow.md): forking, branching, pull request titles, and the [DCO](https://developercertificate.org/) sign-off (`git commit -s`) that every commit needs. Its commands use the `openriti` repository, so replace it with the repository you are contributing to.
 - [AI policy](https://github.com/openriti-platform/openriti/blob/main/docs/contributors/AI-POLICY.md): what we expect when you use AI tools in a contribution.
 
 OpenRiti follows the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md).
