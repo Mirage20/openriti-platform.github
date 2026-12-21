@@ -105,6 +105,8 @@ Release lines cut before the rename (v1.3 and older) still publish the portal im
 
 ### Prerelease (e.g., v1.1.0-rc.1)
 
+This section is for a prerelease of a new minor, where `release-vMAJOR.MINOR` does not exist yet. If that branch exists, both orchestrators tag the prerelease on it: no temporary branch is created, and the module `*_version` inputs must be left out.
+
 A temporary `release-vMAJOR.MINOR.PATCH-PRE_RELEASE_ID` branch is created for the **openriti** repo (via `action: full`). The **backstage-plugins** repo tags directly on `main` (via `action: tag`). Because no mirror release branch is cut, the openriti e2e gate's UI leg falls back to the `latest-dev` `openriti-ui` image. The temporary branch can be cleaned up after the final release is done.
 
 1. **Release openriti**
