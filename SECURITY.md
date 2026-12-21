@@ -10,7 +10,7 @@ Instead, report them privately through the advisory form of the core repository,
 
 **[Report a vulnerability](https://github.com/openriti-platform/openriti/security/advisories/new)**
 
-Name the affected repository and version in the report. You can also report by email to [security@openriti.dev](mailto:security@openriti.dev).
+Name the affected repository and version in the report.
 
 ## Full Policy
 
