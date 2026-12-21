@@ -9,6 +9,8 @@ The full guide is the [OpenRiti contributor guide](https://github.com/openriti-p
 
 OpenRiti follows the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md).
 
+Issues for every repository are tracked in the core repository. To report a bug or request a feature, [open an issue](https://github.com/openriti-platform/openriti/issues/new/choose) there and mention the repository it is about.
+
 To report a security vulnerability, follow the [security policy](https://github.com/openriti-platform/.github/blob/main/SECURITY.md) instead of opening an issue.
 
 If you have questions, join our [Slack community](https://openriti.dev/slack/) or open a [GitHub Discussion](https://github.com/openriti-platform/openriti/discussions).
